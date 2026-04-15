@@ -1,0 +1,3 @@
+staging is the process of selecting files to be included in the next commit using the git add command.
+
+Committing saves the staged changes into the Git repository with a message decribing what was changed.
