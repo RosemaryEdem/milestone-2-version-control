@@ -1,0 +1,5 @@
+*.log
+.env
+node_modules/
+_pysache_/
+.DS_store
